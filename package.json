@@ -15,8 +15,11 @@
   "dependencies": {
     "hsluv": "^0.0.1"
   },
+  "peerDependencies": {
+    "stylus": "^0.64.0"
+  },
   "devDependencies": {
-    "stylus": "*"
+    "stylus": "^0.64.0"
   },
   "overrides": {
     "stylus": {
@@ -24,6 +27,7 @@
     }
   },
   "scripts": {
-    "test": "node test.js"
+    "test": "node test.js",
+    "test:package": "node test-package.js"
   }
 }

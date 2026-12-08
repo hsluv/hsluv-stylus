@@ -16,10 +16,10 @@ for hue in 0deg 30deg 60deg 90deg 120deg 150deg
 
 # Usage
 
-Install the plugin:
+Install the plugin alongside its Stylus peer dependency:
 
 ```Shell
-npm install hsluv-stylus
+npm install hsluv-stylus stylus@^0.64.0
 ```
 
 To use from command line, run stylus like this:
