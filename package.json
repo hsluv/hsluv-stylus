@@ -18,6 +18,11 @@
   "devDependencies": {
     "stylus": "*"
   },
+  "overrides": {
+    "stylus": {
+      "glob": "^15.0.2"
+    }
+  },
   "scripts": {
     "test": "node test.js"
   }
